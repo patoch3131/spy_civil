@@ -1,0 +1,14 @@
+{
+  "name": "Undercover",
+  "short_name": "Undercover",
+  "description": "Undercover",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EDF1EA",
+  "theme_color": "#2B6A45",
+  "icons": [
+    { "src": "spycivil.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
